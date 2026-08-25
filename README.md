@@ -12,7 +12,9 @@ or point your agent at the live index: `https://julianleiss.com/.well-known/agen
 
 ## Contents
 
-- `skills/julianleiss-portfolio/SKILL.md` — when to use the site, how to read it, how to prepare a hiring brief.
+- `skills/julianleiss-portfolio/SKILL.md` — when to use the site and how to read it.
+- `skills/julianleiss-hiring/SKILL.md` — availability, rates (USD 50–100/h), engagement formats, how to prepare a brief.
+- `skills/julianleiss-agent-api/SKILL.md` — MCP servers, NLWeb `/ask`, A2A, OpenAPI: calling the site from code.
 - `plugin.json` — Agent Plugins 1.0.0 manifest (`$schema: https://agent-plugins.org/schemas/1.0.0/plugin.schema.json`).
 - `AGENTS.md` — instructions for coding agents working in this repo.
 
