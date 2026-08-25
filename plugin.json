@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "julianleiss-portfolio",
+  "version": "1.0.0",
+  "description": "Agent skill for reading Julián Leiss's portfolio (julianleiss.com): projects, services, availability, pricing and contact, all in markdown.",
+  "author": {
+    "name": "Julián Leiss",
+    "email": "hello@leiss.site",
+    "url": "https://julianleiss.com"
+  },
+  "homepage": "https://julianleiss.com/llms.txt",
+  "repository": "https://github.com/julianleiss/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "portfolio",
+    "brand-identity",
+    "information-design",
+    "buenos-aires",
+    "julianleiss"
+  ]
+}
